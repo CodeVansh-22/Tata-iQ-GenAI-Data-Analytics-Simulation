@@ -29,7 +29,7 @@ Acting as a Data Analyst for **Geldium**, a financial services provider, this pr
 │   ├── Task2_GenAI_Predictive_Modeling.docx     # Predictive modeling logic & fairness evaluation
 │   └── Task3_Executive_Collections_Report.docx  # 2-page strategic report for Head of Collections
 ├── presentation/
-│   └── Task4_AI_Collections_Strategy_Deck.pptx  # Executive presentation on Agentic AI collections system
+│   └── Task4_AI_Collections_Strategy.pptx  # Executive presentation on Agentic AI collections system
 └── Tata_Forage_Certificate.pdf                  # Official completion certificate
 ```
 
